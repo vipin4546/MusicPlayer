@@ -145,10 +145,11 @@ function pauseSong(){
     document.querySelectorAll(".song-card")
 .forEach(card=>card.classList.remove("active-song"))
 
-activeBtn.parentElement.classList.add("active-song")
+
 
     let activeBtn = document.querySelector(`[data-index="${currentSongIndex}"] button`)
     if(activeBtn){
+        activeBtn.parentElement.classList.add("active-song")
         activeBtn.classList.remove("play-btn");
         activeBtn.classList.add("pause-btn");
         currentSongNode = activeBtn;
